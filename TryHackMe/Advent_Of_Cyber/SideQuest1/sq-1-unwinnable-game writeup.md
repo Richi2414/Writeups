@@ -21,7 +21,7 @@ The secret is found in the client-side JS: "yeti-loves-round-numbers".
 ![source code](assets/source_code.png)
 
 On using burp-suite and capturing the request:
-![burp req1](assets/burp_req1.png)
+![burp req1](assets/burp_req1 1.png)
 
 I forged a token with a fake score of 1000 using the secret.
 
